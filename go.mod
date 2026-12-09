@@ -1,6 +1,6 @@
 module github.com/newrelic/nri-kafka
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/IBM/sarama v1.43.3
