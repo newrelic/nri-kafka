@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## Unreleased
 
+## v3.30.3 - 2026-12-10
+
+### ⛓️ Dependencies
+- Updated source
+
 ## v3.30.2 - 2026-11-18
 
 ### ⛓️ Dependencies
